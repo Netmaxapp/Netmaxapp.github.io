@@ -76,6 +76,12 @@
   .nm-logo { width: 32px; height: 32px; border-radius: 8px; flex: none; object-fit: cover; }
   .nm-logo--lg { width: 1em; height: 1em; border-radius: 0.2em; }
   @media (max-width: 340px) { .nav__logo .nm-logo { display: none; } }
+  .nm-app { align-items: center; }
+  .nm-phones { display: flex; justify-content: center; gap: 4%; }
+  .nm-phone { width: 46%; max-width: 300px; height: auto; border-radius: 12% / 5.5%; box-shadow: 0 30px 80px -20px rgba(61,255,110,.25), 0 0 0 1px rgba(255,255,255,.08); transition: transform .4s ease; }
+  .nm-phone--b { margin-top: 12%; }
+  .nm-phone:hover { transform: translateY(-4px); }
+  @media (max-width: 767px) { .nm-phones { margin-top: var(--s-6, 32px); } }
   .wait-panel { --p-h: 520px; background: radial-gradient(80% 70% at 20% 0%, #23287a, transparent 70%), #0d0f36; }
   .wait-panel .stage > .at-rise { --ax: 48px; --ay: 64px; --fit-max: 420px; }
   .nm-times .nm-line { font-size: 15px; padding: 12px 0; } .nm-times .nm-line .nm-time { margin-left: auto; }
@@ -162,6 +168,24 @@
         </div>
       </div>
     </div></div>
+  </section>
+
+  <section class="section" id="app" aria-labelledby="app-h">
+    <div class="wrap">
+      <div class="grid nm-app">
+        <div class="span-5 stack-6 nm-app__text">
+          <div class="section-head">
+            <h2 id="app-h">The real app, from our own phone.</h2>
+            <p>Everyone you know on one globe. Open the local time panel and you see what time it is for your friends in Barcelona, Madrid, Athens and Rio before you text.</p>
+          </div>
+          <div class="btn-row"><a class="btn btn--primary" href="https://tally.so/r/DqqyzZ" target="_blank" rel="noopener">Get it in January</a></div>
+        </div>
+        <div class="span-6 start-7 nm-phones">
+          <img class="nm-phone" src="assets/app-globe_atlantic.jpg" alt="NET-MAX globe screen: friends grouped by country, 8 in the United States, 4 in Spain, 3 in Europe, 8 in Argentina" width="660" height="1428" loading="lazy">
+          <img class="nm-phone nm-phone--b" src="assets/app-globe_localtime.jpg" alt="NET-MAX globe with the local time panel open: Barcelona and Madrid 3:54 PM, Athens 4:54 PM, Rio 11:54 AM" width="660" height="1428" loading="lazy">
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="section" id="how" aria-labelledby="how-h">
